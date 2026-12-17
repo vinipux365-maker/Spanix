@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:06:49Z",
+ "updated": "2026-12-17T05:53:46Z",
  "source": "fragment.com — самая дешёвая цена продажи",
  "prices": {
   "heartlocket": 1778,
@@ -24,7 +24,7 @@
   "khabibspapakha": 45,
   "bondedring": 63,
   "lowrider": 111,
-  "scaredcat": 353,
+  "scaredcat": 355,
   "swisswatch": 87,
   "surgeboard": 11,
   "toybear": 50,
@@ -44,7 +44,7 @@
   "ufcstrike": 30,
   "flyingbroom": 19,
   "skystilettos": 40,
-  "cupidcharm": 38,
+  "cupidcharm": 36,
   "crystalball": 24,
   "recordplayer": 22,
   "madpumpkin": 20,
@@ -95,7 +95,7 @@
   "restlessjar": 10,
   "petsnake": 9,
   "lushbouquet": 13,
-  "bigyear": 8,
+  "bigyear": 9,
   "snakebox": 8,
   "lightsword": 12,
   "holidaydrink": 9,
@@ -118,6 +118,6 @@
   "cloverpin": 10,
   "instantramen": 9,
   "happybrownie": 9,
-  "icecream": 9
+  "icecream": 8
  }
 }
